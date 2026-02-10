@@ -17,6 +17,10 @@
 
 ---
 
+> **Fork notice:** This fork disables automatic Git branch creation in `/speckit.specify`. The workflow stays on the current branch instead of running `git checkout -b` for each new feature. Directory structure, spec templating, and feature numbering remain unchanged. See [upstream](https://github.com/github/spec-kit) for the original behavior.
+
+---
+
 ## Table of Contents
 
 - [🤔 What is Spec-Driven Development?](#-what-is-spec-driven-development)
